@@ -25,15 +25,10 @@ order by
     avg_salary desc
 limit 10
 
-/*
-Here is the breakdown of the highest-paying Business Analyst skills in 3 key trends based on your query results:
-
-1. DevOps & Automation Command the Highest Premium: The massive outlier is Chef at $220,000. 
-   This indicates that Business Analysts who can bridge the gap into infrastructure automation and DevOps are exceptionally rare and highly valued.
-2. Advanced Cloud & Big Data Expertise is Required: Employers are paying top salaries for 
-   BAs who can directly navigate modern data pipelines, cloud platforms, and non-relational databases, with tools like Phoenix ($135k), MongoDB ($120k), BigQuery ($115k), GCP ($115k), and Snowflake ($114k) dominating the top tiers.
-3. Programming & Data Science Outpace Standard BI: While high-end BI tools like Looker ($130k) remain lucrative,
-   advanced analytical programming languages like Python ($116k) and R ($114k) are highly compensated, reflecting a shift toward BAs performing complex statistical modeling and predictive analytics.
+/* Key findings
+- Chef has the highest average ($220,000), but in the top-10 jobs query it appears in a single posting.
+- This query has no minimum posting count, so rare skills can rank high on very few jobs.
+- Query 4 adds a minimum of more than 10 postings and is the better guide.
 */
 
 /*

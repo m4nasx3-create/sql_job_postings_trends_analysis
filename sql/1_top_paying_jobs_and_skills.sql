@@ -32,11 +32,10 @@ order BY
     salary_year_avg DESC
 
 
-/* Key Skill Insights
-The Core Foundation: SQL and Python are the undisputed leaders, each appearing in 5 of the top job postings. They form the baseline technical requirement for high-paying data roles.
-Data Visualization & Spreadsheets: Excel and Tableau are the next most critical skills, each requested in 4 different roles, highlighting the continued importance of data presentation and traditional spreadsheet analysis.
-Specialized BI & Stats: Looker, R, and SAS form a secondary tier of specialized skills, each appearing twice.
-Niche & High-Value Skills: Interestingly, while mentioned only once, the skill Chef was associated with the highest average salary ($220,000) in this specific sample. Cloud platforms like GCP and BigQuery also make appearances. 
+/* Key findings
+- 8 of the top 10 jobs list skills. SQL and Python each appear in 5 of them.
+- Excel and Tableau each appear in 4; Looker and R in 2.
+- SAS appears twice below for one job, because the dataset stores it under two skill IDs.
 
 [
   {
