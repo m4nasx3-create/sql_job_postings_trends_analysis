@@ -59,8 +59,8 @@ order BY
 Key Skill Insights:
 - **The Core Foundation:** SQL and Python are the undisputed leaders, each appearing in 5 of the top job postings. They form the baseline technical requirement for high-paying data roles.
 - **Data Visualization & Spreadsheets:** Excel and Tableau are the next most critical skills, each requested in 4 different roles, highlighting the continued importance of data presentation and traditional spreadsheet analysis.
-- **Specialized BI & Stats:** Looker, R, and SAS form a secondary tier of specialized skills, each appearing twice.
-- **Niche & High-Value Skills:** Interestingly, while mentioned only once, the skill Chef was associated with the highest average salary ($220,000) in this specific sample. Cloud platforms like GCP and BigQuery also make appearances. 
+- **Specialized BI & Stats:** Looker and R form a secondary tier of specialized skills, each appearing twice.
+- **Niche & High-Value Skills:** Interestingly, while mentioned only once, the skill Chef was associated with the highest average salary ($220,000) in this specific sample. SAS and cloud platforms like GCP and BigQuery also appear once each. 
 
 ![Top paying roles](assets/top_paying_roles.png)
 *Bar graph visualizing the salary for the top 10 salaries for Business Analysts; ChatGPT generated this graph from my SQL query results*
@@ -210,7 +210,7 @@ Throughout this adventure, I've turbocharged my SQL toolkit with some serious fi
 ### Insights
 1. **Top-Paying Business Analyst Jobs:** The highest-paying jobs for business analysts that allow remote work offer a wide range of salaries, the highest at $220,000!
 2. **Skills for Top-Paying Jobs:** High-paying business analyst jobs require advanced proficiency in SQL, suggesting it's a critical skill for earning a top salary.
-3. **Most In-Demand Skills:** Excel is also the most demanded skill in the business analyst job market, thus making it essential for job seekers.
+3. **Most In-Demand Skills:** SQL is the most demanded skill in the business analyst job market, followed by Excel, thus making both essential for job seekers.
 4. **Skills with Higher Salaries:** Specialized skills, such as Chef and Numpy, are associated with the highest average salaries, indicating a premium on niche expertise.
 5. **Optimal Skills for Job Market Value:** SQL leads in demand and offers for a high average salary, positioning it as one of the most optimal skills for business analysts to learn to maximize their market value.
 
